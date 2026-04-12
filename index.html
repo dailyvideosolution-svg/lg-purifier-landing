@@ -1,0 +1,3391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>LG전자 정수기 구독 | 최대 40만원 혜택 | 공식 상담센터</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.9/variable/pretendardvariable.min.css" rel="stylesheet">
+<style>
+  :root {
+    --primary: #E5004F;
+    --primary-dark: #C20043;
+    --primary-light: #FFF0F4;
+    --accent: #FF6B35;
+    --blue: #1C49FF;
+    --blue-light: #E8EDFF;
+    --dark: #0F1729;
+    --dark-card: #1A2340;
+    --green: #00C853;
+    --gold: #FCD34D;
+    --gray-900: #111827;
+    --gray-700: #374151;
+    --gray-500: #6B7280;
+    --gray-300: #D1D5DB;
+    --gray-100: #F3F4F6;
+    --gray-50: #F9FAFB;
+    --white: #FFFFFF;
+    --radius: 16px;
+    --radius-sm: 12px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--white);
+    color: var(--gray-900);
+    max-width: 480px;
+    margin: 0 auto;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+
+  /* ── Animations ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+  @keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.3; } }
+  @keyframes countPulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.15); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  @keyframes floatBadge {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+
+  /* ══════════════════════════════
+     TRUST BAR (공식 인증 얇은 바)
+     ══════════════════════════════ */
+  .trust-bar {
+    background: var(--gray-900);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 20px;
+    text-align: center;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .trust-bar-icon { font-size: 14px; }
+
+  /* ══════════════════════════════
+     TOP BAR
+     ══════════════════════════════ */
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-100);
+    position: sticky;
+    top: 0;
+    z-index: 90;
+  }
+  .top-bar .logo {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--gray-900);
+    letter-spacing: -0.03em;
+  }
+  .top-bar .logo span { color: var(--primary); }
+  .top-bar .cta-sm {
+    background: var(--primary);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    animation: pulse 2s infinite;
+  }
+
+  /* ══════════════════════════════
+     HERO
+     ══════════════════════════════ */
+  .hero {
+    background: linear-gradient(180deg, #0F1729 0%, #1a1a3e 50%, #2d1b4e 100%);
+    padding: 44px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -80px;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(229,0,79,0.2) 0%, transparent 70%);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: -60px;
+    width: 180px; height: 180px;
+    background: radial-gradient(circle, rgba(28,73,255,0.15) 0%, transparent 70%);
+  }
+  .hero-urgency-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(229,0,79,0.2);
+    border: 1px solid rgba(229,0,79,0.4);
+    color: #FF6B8A;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 16px;
+    border-radius: 24px;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-urgency-bar .dot {
+    width: 7px; height: 7px;
+    background: #FF3B30;
+    border-radius: 50%;
+    animation: blink 1.4s infinite;
+  }
+  .hero h1 {
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.4;
+    letter-spacing: -0.04em;
+    color: var(--white);
+    margin-bottom: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 .highlight {
+    color: var(--gold);
+    display: block;
+    font-size: 44px;
+    margin: 8px 0;
+    letter-spacing: -0.05em;
+  }
+  .hero h1 .sub-hook {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    margin-top: 4px;
+  }
+  .hero h1 .hero-sub-line {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.55);
+    margin-top: 6px;
+    letter-spacing: -0.01em;
+  }
+  .hero-shock {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin: 24px 0;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-shock p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+  }
+  .hero-shock p strong { color: var(--gold); font-weight: 800; }
+  .hero-shock p .line-through { text-decoration: line-through; color: rgba(255,255,255,0.4); }
+  .hero-benefits-mini {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0 28px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-benefit-tag {
+    flex: 1;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 10px;
+    padding: 12px 8px;
+    text-align: center;
+  }
+  .hero-benefit-tag .emoji { font-size: 20px; display: block; margin-bottom: 4px; }
+  .hero-benefit-tag .text {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.3;
+  }
+  .hero-benefit-tag .text .hl {
+    display: block;
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: -0.3px;
+    text-shadow: 0 0 10px rgba(255,215,0,0.4);
+  }
+
+  /* ══════════════════════════════
+     DEPOSIT VISUAL — 핸드폰 입금 알림 (Phone Push)
+     ══════════════════════════════ */
+  .deposit-visual {
+    position: relative;
+    z-index: 1;
+    margin: 28px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .phone-frame {
+    width: 280px;
+    height: 360px;
+    background: linear-gradient(170deg, #2a2a3e 0%, #17171f 100%);
+    border-radius: 36px;
+    padding: 10px;
+    position: relative;
+    box-shadow:
+      0 30px 80px rgba(0,0,0,0.55),
+      0 12px 30px rgba(0,0,0,0.35),
+      inset 0 1px 0 rgba(255,255,255,0.1),
+      inset 0 -2px 6px rgba(0,0,0,0.4);
+    border: 1.5px solid rgba(255,255,255,0.08);
+  }
+  .phone-notch {
+    position: absolute;
+    top: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 22px;
+    background: #000;
+    border-radius: 0 0 14px 14px;
+    z-index: 3;
+  }
+  .phone-screen {
+    width: 100%;
+    height: 100%;
+    border-radius: 28px;
+    background-image: linear-gradient(180deg, rgba(10,15,30,0.75) 0%, rgba(30,25,55,0.65) 50%, rgba(60,30,80,0.8) 100%);
+    padding: 44px 14px 14px;
+    position: relative;
+    overflow: hidden;
+    text-align: left;
+  }
+  .phone-status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+    padding: 0 10px 12px;
+  }
+  .phone-status-bar .battery {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    opacity: 0.95;
+  }
+  .phone-lock-info {
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 18px;
+  }
+  .phone-lock-info .pl-date {
+    font-size: 12px;
+    font-weight: 500;
+    opacity: 0.85;
+    letter-spacing: 0.02em;
+  }
+  .phone-lock-info .pl-time {
+    font-size: 48px;
+    font-weight: 300;
+    line-height: 1;
+    margin-top: 4px;
+    letter-spacing: -0.02em;
+  }
+  .push-notif {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-radius: 18px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    animation: pushLoop 5s ease-in-out infinite;
+    transform-origin: center bottom;
+    will-change: transform, opacity, box-shadow;
+    position: relative;
+  }
+  .push-notif::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 21px;
+    border: 2px solid rgba(0,200,83,0);
+    pointer-events: none;
+    animation: pushRing 5s ease-in-out infinite;
+  }
+  @keyframes pushLoop {
+    0% { transform: translateY(60px) scale(0.85); opacity: 0; }
+    8% { transform: translateY(-6px) scale(1.03); opacity: 1; }
+    12% { transform: translateY(2px) scale(1); opacity: 1; }
+    15% { transform: translateY(0) scale(1); opacity: 1; }
+    20%, 22% { transform: translateX(0) scale(1); }
+    21% { transform: translateX(-3px) scale(1); }
+    23% { transform: translateX(3px) scale(1); }
+    24% { transform: translateX(0) scale(1); }
+    30% { box-shadow: 0 8px 32px rgba(0,200,83,0.55), 0 0 0 6px rgba(0,200,83,0.2); }
+    45% { box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+    85% { transform: translateY(0) scale(1); opacity: 1; }
+    95% { transform: translateY(6px) scale(0.98); opacity: 0.6; }
+    100% { transform: translateY(60px) scale(0.85); opacity: 0; }
+  }
+  @keyframes pushRing {
+    0%, 18% { border-color: rgba(0,200,83,0); transform: scale(1); opacity: 0; }
+    22% { border-color: rgba(0,200,83,0.9); transform: scale(1); opacity: 1; }
+    40% { border-color: rgba(0,200,83,0); transform: scale(1.12); opacity: 0; }
+    100% { border-color: rgba(0,200,83,0); transform: scale(1); opacity: 0; }
+  }
+  @keyframes iconJiggle {
+    0%, 17%, 25%, 100% { transform: rotate(0deg); }
+    19% { transform: rotate(-12deg); }
+    21% { transform: rotate(12deg); }
+    23% { transform: rotate(-6deg); }
+  }
+  @keyframes amtGlow {
+    0%, 18%, 45%, 100% { color: #00A85A; text-shadow: none; }
+    22% { color: #00E676; text-shadow: 0 0 12px rgba(0,230,118,0.7); }
+    30% { color: #00A85A; text-shadow: 0 0 4px rgba(0,200,83,0.3); }
+  }
+  .push-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #FFCC00 0%, #FFA800 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 900;
+    color: #3D2A00;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(255,168,0,0.45);
+    animation: iconJiggle 5s ease-in-out infinite;
+  }
+  .push-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .push-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2px;
+  }
+  .push-app {
+    font-size: 11px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -0.01em;
+  }
+  .push-time {
+    font-size: 10px;
+    color: #8E8E93;
+    font-weight: 500;
+  }
+  .push-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 2px;
+    letter-spacing: -0.02em;
+  }
+  .push-amount-line {
+    font-size: 13px;
+    font-weight: 900;
+    color: #00A85A;
+    letter-spacing: -0.02em;
+    margin-top: 3px;
+  }
+  .push-amount-line .amt {
+    font-size: 15px;
+    animation: amtGlow 5s ease-in-out infinite;
+    display: inline-block;
+  }
+  .push-sub {
+    font-size: 10px;
+    color: #555;
+    margin-top: 2px;
+    line-height: 1.35;
+  }
+  .deposit-caption {
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.85);
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+  .deposit-caption::before {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 2px;
+    background: rgba(255,255,255,0.4);
+    margin: 0 auto 10px;
+  }
+
+  /* ══════════════════════════════
+     COMBO — 결합 유도 섹션
+     ══════════════════════════════ */
+  .combo {
+    background: linear-gradient(180deg, #F8F0FF 0%, var(--white) 100%);
+  }
+  .combo-header { text-align: center; }
+  .combo-badge {
+    display: inline-block;
+    background: #7C3AED;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+
+  .combo-visual {
+    margin: 28px 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .combo-visual::-webkit-scrollbar { display: none; }
+  .combo-equation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: fit-content;
+    padding: 0 4px;
+  }
+  .combo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    background: var(--white);
+    border: 2px solid var(--gray-100);
+    border-radius: 14px;
+    padding: 12px 14px;
+    min-width: 72px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  .combo-item.active {
+    border-color: var(--primary);
+    box-shadow: 0 2px 12px rgba(229,0,79,0.12);
+  }
+  .combo-icon { font-size: 24px; }
+  .combo-name { font-size: 10px; font-weight: 700; color: var(--gray-700); }
+  .combo-plus {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--gray-300);
+    flex-shrink: 0;
+  }
+  .combo-equal {
+    font-size: 18px;
+    font-weight: 800;
+    color: #7C3AED;
+    flex-shrink: 0;
+  }
+  .combo-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #7C3AED;
+    color: var(--white);
+    border-radius: 14px;
+    padding: 12px 16px;
+    min-width: 64px;
+  }
+  .combo-discount {
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+  }
+  .combo-result-text {
+    font-size: 9px;
+    font-weight: 600;
+    opacity: 0.8;
+  }
+
+  .combo-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .combo-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 16px 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+  .combo-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  }
+  .cc-icon { font-size: 32px; }
+  .cc-info h4 {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--gray-900);
+    margin-bottom: 2px;
+    letter-spacing: -0.02em;
+  }
+  .cc-price {
+    font-size: 13px;
+    font-weight: 700;
+    color: #7C3AED;
+    margin-bottom: 2px;
+  }
+  .cc-desc {
+    font-size: 11px;
+    color: var(--gray-500);
+    line-height: 1.4;
+  }
+  .cc-tag {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #7C3AED;
+    background: #F3E8FF;
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+  .cc-tag:empty { display: none; }
+
+  .combo-tip {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #F3E8FF;
+    border: 1px solid #E9D5FF;
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+  .tip-icon { font-size: 20px; flex-shrink: 0; }
+  .combo-tip h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #7C3AED;
+    margin-bottom: 2px;
+  }
+  .combo-tip p {
+    font-size: 12px;
+    color: var(--gray-700);
+    line-height: 1.5;
+  }
+
+  .combo-cta {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: #7C3AED;
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+    text-align: center;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 4px 16px rgba(124,58,237,0.3);
+    transition: transform 0.2s;
+  }
+  .combo-cta:active { transform: scale(0.97); }
+
+  /* ══════════════════════════════
+     OFFICIAL — LG 공식 대행사 신뢰 섹션
+     ══════════════════════════════ */
+  .official {
+    position: relative;
+    padding-bottom: 40px;
+    padding-top: 0;
+    overflow: hidden;
+  }
+  .official::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(180deg, rgba(10,15,30,0.55) 0%, rgba(10,15,30,0.88) 40%, rgba(10,15,30,0.96) 100%),
+      url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80');
+    background-size: cover;
+    background-position: center top;
+    z-index: 0;
+  }
+  .official > * {
+    position: relative;
+    z-index: 1;
+  }
+  .official-hero {
+    position: relative;
+    margin: 0 -20px 28px;
+    padding: 48px 20px 32px;
+  }
+  .official-hero-inner {
+    display: flex;
+    flex-direction: column;
+  }
+  .official-hq-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 6px 12px;
+    border-radius: 100px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+  .official-hq-tag .dot {
+    width: 6px;
+    height: 6px;
+    background: #00E676;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00E676;
+  }
+  .official-hero h2.alert-title {
+    font-size: 22px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.35;
+    letter-spacing: -0.04em;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+    margin: 0;
+  }
+  .official-hero h2.alert-title .accent {
+    color: #FF6B8A;
+  }
+  .official-hero-meta {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+  .official-hero-meta span {
+    font-size: 10px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.85);
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.18);
+    padding: 5px 10px;
+    border-radius: 6px;
+    letter-spacing: -0.01em;
+  }
+  .official-alert {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  .alert-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    animation: floatBadge 2s ease-in-out infinite;
+  }
+  .alert-title {
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--gray-900);
+    line-height: 1.4;
+    letter-spacing: -0.04em;
+  }
+
+  .official-warning {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .warning-card {
+    border-radius: var(--radius);
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .warning-card.danger {
+    background: #FFF5F5;
+    border: 1.5px solid #FFE0E0;
+  }
+  .warning-card.safe {
+    background: #F0FFF4;
+    border: 1.5px solid #C6F6D5;
+  }
+  .warning-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .warning-card h4 {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .warning-card.danger h4 { color: #E53E3E; }
+  .warning-card.safe h4 { color: #276749; }
+  .warning-card p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--gray-700);
+  }
+  .warning-card p strong {
+    font-weight: 700;
+  }
+  .warning-card.danger p strong { color: #E53E3E; }
+  .warning-card.safe p strong { color: #276749; }
+
+  .official-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .ob-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+  .ob-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+  .ob-item h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 2px;
+    letter-spacing: -0.02em;
+  }
+  .ob-item p {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.5;
+  }
+
+  .official-badge-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+  .ob-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 24px;
+    letter-spacing: -0.01em;
+  }
+
+  /* ══════════════════════════════
+     HERO INLINE FORM — 히어로 바로 아래 폼
+     ══════════════════════════════ */
+  .hero-form {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    margin-top: 28px;
+    text-align: left;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  .hero-form h3 {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--gray-900);
+    text-align: center;
+    margin-bottom: 4px;
+    letter-spacing: -0.03em;
+  }
+  .hero-form .form-sub {
+    font-size: 12px;
+    color: var(--gray-500);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .hero-form .form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .hero-form .form-row .form-group { flex: 1; margin-bottom: 0; }
+
+  .form-group { margin-bottom: 12px; }
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gray-700);
+    margin-bottom: 5px;
+  }
+  .form-group label .required { color: var(--primary); margin-left: 2px; }
+  .form-group input, .form-group select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1.5px solid var(--gray-300);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--gray-900);
+    background: var(--white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(229,0,79,0.1);
+  }
+  .form-group input::placeholder { color: var(--gray-300); }
+  .form-group select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5l5 5 5-5' stroke='%236B7280' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 36px;
+  }
+  .privacy-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 16px;
+    margin-top: 2px;
+  }
+  .privacy-check input[type="checkbox"] {
+    width: 18px; height: 18px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    accent-color: var(--primary);
+  }
+  .privacy-check label {
+    font-size: 11px;
+    color: var(--gray-500);
+    line-height: 1.5;
+  }
+  .privacy-check label a { color: var(--primary); text-decoration: underline; }
+  .form-submit {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+    text-align: center;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    letter-spacing: -0.02em;
+    box-shadow: 0 4px 16px rgba(229,0,79,0.3);
+    transition: transform 0.2s, background 0.2s;
+  }
+  .form-submit:active { transform: scale(0.97); }
+  .form-submit:hover { background: var(--primary-dark); }
+  .form-trust {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .form-trust span {
+    font-size: 10px;
+    color: var(--gray-500);
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  /* ══════════════════════════════
+     SOCIAL PROOF BAR
+     ══════════════════════════════ */
+  .social-proof {
+    background: var(--primary-light);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .social-proof .icon { font-size: 16px; }
+  .social-proof p { font-size: 13px; font-weight: 700; color: var(--primary); }
+  .social-proof p strong { font-weight: 900; }
+  .realtime-count { animation: countPulse 3s infinite; display: inline-block; }
+
+  /* ══════════════════════════════
+     SECTION COMMON
+     ══════════════════════════════ */
+  .section { padding: 56px 24px; }
+  .section-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.04em;
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: -0.04em;
+    color: var(--gray-900);
+    margin-bottom: 10px;
+  }
+  .section-subtitle {
+    font-size: 15px;
+    color: var(--gray-500);
+    line-height: 1.7;
+    margin-bottom: 32px;
+  }
+
+  /* ══════════════════════════════
+     BENEFITS — 혜택 (상위 배치)
+     ══════════════════════════════ */
+  .benefits {
+    background: linear-gradient(180deg, var(--primary-light) 0%, var(--white) 100%);
+  }
+  .benefit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .benefit-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 28px 16px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .benefit-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  }
+  .benefit-card .emoji { font-size: 36px; margin-bottom: 14px; display: block; }
+  .benefit-card h4 {
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 6px;
+    letter-spacing: -0.03em;
+  }
+  .benefit-card p {
+    font-size: 12px;
+    color: var(--gray-500);
+    line-height: 1.5;
+  }
+  .benefit-card.featured {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, var(--primary) 0%, #FF6B35 100%);
+    color: var(--white);
+  }
+  .benefit-card.featured h4 { color: var(--white); font-size: 28px; }
+  .benefit-card.featured p { color: rgba(255,255,255,0.85); font-size: 14px; }
+  .benefit-card.featured .emoji { font-size: 44px; }
+
+  /* ══════════════════════════════
+     MID CTA
+     ══════════════════════════════ */
+  .mid-cta {
+    background: var(--gray-50);
+    padding: 40px 24px;
+    text-align: center;
+  }
+  .mid-cta h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--gray-900);
+    margin-bottom: 8px;
+    letter-spacing: -0.03em;
+  }
+  .mid-cta p { font-size: 14px; color: var(--gray-500); margin-bottom: 20px; }
+  .mid-cta-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+    text-align: center;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 4px 16px rgba(229,0,79,0.3);
+  }
+
+  /* ══════════════════════════════
+     HYGIENE / TECH — LG 위생·기능 차별성
+     ══════════════════════════════ */
+  .hygiene {
+    background: var(--dark);
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+  .hygiene::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 280px; height: 280px;
+    background: radial-gradient(circle, rgba(0,200,83,0.08) 0%, transparent 70%);
+  }
+  .hygiene .section-label { color: var(--green); }
+  .hygiene .section-title { color: var(--white); }
+  .hygiene .section-subtitle { color: rgba(255,255,255,0.5); }
+
+  .hygiene-headline {
+    text-align: center;
+    margin-bottom: 32px;
+    position: relative;
+    z-index: 1;
+  }
+  .hygiene-headline .badge {
+    display: inline-block;
+    background: rgba(0,200,83,0.15);
+    border: 1px solid rgba(0,200,83,0.3);
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    animation: floatBadge 3s ease-in-out infinite;
+  }
+
+  .hygiene-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 28px;
+    position: relative;
+    z-index: 1;
+  }
+  .hygiene-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius);
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    backdrop-filter: blur(4px);
+    transition: transform 0.3s, background 0.3s;
+  }
+  .hygiene-card:hover {
+    transform: translateY(-2px);
+    background: rgba(255,255,255,0.1);
+  }
+  .hygiene-card .h-icon {
+    width: 44px; height: 44px;
+    background: rgba(0,200,83,0.15);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .hygiene-card h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .hygiene-card p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.5;
+  }
+  .hygiene-card .lg-only {
+    display: inline-block;
+    background: rgba(252,211,77,0.15);
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-top: 6px;
+    letter-spacing: 0.03em;
+  }
+
+  /* 얼음 차별성 강조 배너 */
+  .ice-diff {
+    background: linear-gradient(135deg, rgba(229,0,79,0.15) 0%, rgba(252,211,77,0.1) 100%);
+    border: 1px solid rgba(252,211,77,0.3);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+  .ice-diff .vs-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.05em;
+    margin-bottom: 16px;
+  }
+  .ice-compare {
+    display: flex;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .ice-side {
+    flex: 1;
+    border-radius: var(--radius-sm);
+    padding: 16px 12px;
+    text-align: center;
+  }
+  .ice-side.others {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .ice-side.lg {
+    background: rgba(0,200,83,0.1);
+    border: 1px solid rgba(0,200,83,0.25);
+  }
+  .ice-side .side-title {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .ice-side.others .side-title { color: rgba(255,255,255,0.4); }
+  .ice-side.lg .side-title { color: var(--green); }
+  .ice-side .ice-icon { font-size: 36px; margin-bottom: 8px; display: block; }
+  .ice-side .ice-desc {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .ice-side.others .ice-desc { color: rgba(255,255,255,0.35); }
+  .ice-side.lg .ice-desc { color: rgba(255,255,255,0.75); }
+  .ice-side .ice-status {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+  }
+  .ice-side.others .ice-status {
+    background: rgba(255,59,48,0.15);
+    color: #FF6B6B;
+  }
+  .ice-side.lg .ice-status {
+    background: rgba(0,200,83,0.15);
+    color: var(--green);
+  }
+  .ice-diff-note {
+    margin-top: 16px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* ══════════════════════════════
+     HYGIENE — 타사 vs 자사 비교 카드
+     ══════════════════════════════ */
+  .tech-compare-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .tech-compare-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 20px 18px;
+    overflow: hidden;
+  }
+  .tech-compare-card.featured {
+    background: linear-gradient(180deg, rgba(74,222,128,0.08) 0%, rgba(255,255,255,0.02) 100%);
+    border-color: rgba(74,222,128,0.35);
+  }
+  .tcc-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .tcc-title {
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--white);
+    letter-spacing: -0.4px;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+    min-width: 0;
+  }
+  .tcc-badge {
+    background: var(--green);
+    color: var(--dark);
+    font-size: 9px;
+    font-weight: 900;
+    padding: 4px 8px;
+    border-radius: 100px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  .tcc-vs-wrap {
+    display: grid;
+    grid-template-columns: 1fr 28px 1fr;
+    align-items: stretch;
+    gap: 0;
+  }
+  .tcc-side {
+    border-radius: 12px;
+    padding: 12px 10px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .tcc-side.others {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .tcc-side.lg {
+    background: rgba(74,222,128,0.08);
+    border: 1px solid rgba(74,222,128,0.35);
+  }
+  .tcc-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .tcc-side.others .tcc-img {
+    background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+    filter: grayscale(100%);
+    color: rgba(255,255,255,0.4);
+  }
+  .tcc-side.lg .tcc-img {
+    background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 50%, #f0fdf4 100%);
+    color: #059669;
+  }
+  .tcc-img-label {
+    position: absolute;
+    top: 8px; left: 8px;
+    font-size: 9px;
+    font-weight: 800;
+    padding: 3px 7px;
+    border-radius: 100px;
+    letter-spacing: 0.5px;
+  }
+  .tcc-side.others .tcc-img-label {
+    background: rgba(0,0,0,0.55);
+    color: rgba(255,255,255,0.55);
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+  .tcc-side.lg .tcc-img-label {
+    background: #059669;
+    color: #fff;
+  }
+  .tcc-side-title {
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
+  }
+  .tcc-side.others .tcc-side-title { color: rgba(255,255,255,0.45); }
+  .tcc-side.lg .tcc-side-title { color: var(--green); }
+  .tcc-side-desc {
+    font-size: 11px;
+    line-height: 1.5;
+    font-weight: 600;
+  }
+  .tcc-side.others .tcc-side-desc { color: rgba(255,255,255,0.4); }
+  .tcc-side.lg .tcc-side-desc { color: rgba(255,255,255,0.85); }
+  .tcc-vs-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 900;
+    color: rgba(255,255,255,0.3);
+    letter-spacing: 0.5px;
+  }
+  .tcc-note {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(255,255,255,0.1);
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.5;
+    text-align: center;
+  }
+  .tcc-note strong { color: var(--green); font-weight: 800; }
+
+  /* 하단 추가 기능 카드 (고온살균/UV살균) */
+  .tech-extra-title {
+    margin-top: 28px;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .tech-extra-title::before, .tech-extra-title::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    vertical-align: middle;
+    margin: 0 10px;
+  }
+  .tech-extra-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .tech-extra-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 14px;
+    padding: 16px 14px;
+    text-align: center;
+  }
+  .tech-extra-card .te-icon {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 8px;
+  }
+  .tech-extra-card h4 {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  .tech-extra-card p {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.5;
+  }
+
+  /* ══════════════════════════════
+     PAIN POINTS
+     ══════════════════════════════ */
+  .pain { background: var(--white); }
+  .pain-cards { display: flex; flex-direction: column; gap: 12px; }
+  .pain-card {
+    background: var(--gray-100);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: transform 0.3s;
+  }
+  .pain-card:hover { transform: translateY(-2px); }
+  .pain-card .emoji { font-size: 28px; flex-shrink: 0; }
+  .pain-card h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .pain-card p {
+    font-size: 13px;
+    color: var(--gray-500);
+    line-height: 1.5;
+  }
+  .pain-card .pain-stat {
+    display: inline-block;
+    background: rgba(229,0,79,0.1);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-top: 6px;
+  }
+
+  /* ══════════════════════════════
+     PRODUCT SHOWCASE
+     ══════════════════════════════ */
+  .products { background: var(--white); }
+  .product-scroll { display: flex; flex-direction: column; gap: 16px; }
+  .product-card {
+    background: var(--gray-50);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    border: 2px solid transparent;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    position: relative;
+  }
+  .product-card:hover, .product-card.selected {
+    border-color: var(--primary);
+    box-shadow: 0 4px 16px rgba(229,0,79,0.12);
+  }
+  .product-card .product-icon {
+    width: 80px; height: 80px;
+    background: var(--white);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .product-card .product-info h4 {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--gray-900);
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .product-card .product-info .price {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 4px;
+  }
+  .product-card .product-info .price .original {
+    text-decoration: line-through;
+    color: var(--gray-300);
+    font-weight: 500;
+    font-size: 12px;
+    margin-right: 4px;
+  }
+  .product-card .product-info .desc {
+    font-size: 12px;
+    color: var(--gray-500);
+    line-height: 1.4;
+  }
+  .product-card .best-badge {
+    position: absolute;
+    top: -1px; right: 16px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 0 0 8px 8px;
+  }
+  .product-card .hot-badge {
+    position: absolute;
+    top: -1px; right: 16px;
+    background: #FF6B35;
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 0 0 8px 8px;
+  }
+  .product-card .model-code {
+    font-size: 11px;
+    color: var(--gray-500);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    margin-bottom: 6px;
+  }
+  .product-card .cashback-tag {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 5px 10px;
+    background: linear-gradient(90deg, #FFF4E8 0%, #FFEBD6 100%);
+    border: 1px solid #FFCB8F;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #B8540A;
+  }
+  .product-card .cashback-tag strong {
+    color: var(--primary);
+    font-weight: 900;
+  }
+  .product-note {
+    margin-top: 20px;
+    padding: 12px 14px;
+    background: var(--gray-50);
+    border-radius: 8px;
+    font-size: 11px;
+    color: var(--gray-500);
+    line-height: 1.7;
+  }
+
+  /* ══════════════════════════════
+     구독 vs 일시불 비교표
+     ══════════════════════════════ */
+  .subscribe-compare {
+    background: var(--gray-50);
+  }
+  .sub-table-wrap {
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: 1px solid var(--gray-100);
+  }
+  .sub-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    table-layout: fixed;
+  }
+  /* 헤더 통일 */
+  .sub-table thead th {
+    padding: 14px 10px;
+    font-size: 12px;
+    font-weight: 800;
+    text-align: center;
+    border-bottom: 2px solid var(--gray-100);
+    letter-spacing: -0.2px;
+  }
+  .sub-table thead th:first-child {
+    background: var(--gray-50);
+    color: var(--gray-500);
+    width: 28%;
+  }
+  .sub-table thead th:nth-child(2) {
+    background: var(--gray-50);
+    color: var(--gray-500);
+    width: 36%;
+  }
+  .sub-table thead th:last-child {
+    background: var(--primary-light);
+    color: var(--primary);
+    width: 36%;
+  }
+  /* 바디 셀 통일 */
+  .sub-table td {
+    padding: 14px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--gray-100);
+    line-height: 1.4;
+    letter-spacing: -0.2px;
+  }
+  /* 첫번째 컬럼 (항목) */
+  .sub-table td.col-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gray-500);
+    text-align: center;
+    background: var(--gray-50);
+  }
+  /* 일시불 컬럼 — 회색 통일 */
+  .sub-table td.col-lump {
+    color: var(--gray-500);
+    background: var(--white);
+  }
+  /* 구독 컬럼 — 프라이머리(핑크) 통일 */
+  .sub-table td.col-sub {
+    color: var(--primary);
+    background: rgba(229,0,79,0.02);
+  }
+  /* 모든 small 태그 통일 */
+  .sub-table td small {
+    display: block;
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--gray-400);
+    margin-top: 3px;
+    letter-spacing: 0;
+  }
+  .sub-table td.col-sub small { color: rgba(229,0,79,0.6); }
+  /* 마지막 행 */
+  .sub-table tr:last-child td { border-bottom: none; }
+  .sub-table .highlight-row td {
+    background: var(--primary-light) !important;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  .sub-table .highlight-row td.col-label {
+    color: var(--gray-700);
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .sub-table .highlight-row td.col-lump {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--gray-500);
+  }
+  .sub-table .highlight-row td.col-sub {
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--primary);
+  }
+  /* 월 비용 셀 — 다른 셀과 동일 폰트 */
+  .sub-table td.col-sub.price-highlight {
+    padding: 14px 10px;
+  }
+  .sub-table .price-old {
+    display: block;
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--gray-400);
+    text-decoration: line-through;
+    line-height: 1.3;
+    margin-bottom: 2px;
+  }
+  .sub-table .price-main {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.4;
+    letter-spacing: -0.2px;
+  }
+  .sub-table .price-main .unit {
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .sub-verdict {
+    text-align: center;
+    margin-top: 20px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 22px 20px;
+    border-radius: var(--radius);
+    line-height: 1.3;
+    box-shadow: 0 10px 30px rgba(229,0,79,0.22);
+  }
+  .sub-verdict strong {
+    display: block;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: -0.3px;
+  }
+  .sub-verdict-note {
+    text-align: center;
+    margin-top: 12px;
+    padding: 0 4px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--gray-500);
+  }
+
+  /* ══════════════════════════════
+     COMPARISON — 타사 비교 (Dark)
+     ══════════════════════════════ */
+  .compare {
+    background: var(--dark);
+    color: var(--white);
+  }
+  .compare .section-label { color: var(--green); }
+  .compare .section-title { color: var(--white); }
+  .compare .section-subtitle { color: rgba(255,255,255,0.5); }
+  .compare-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--dark-card);
+  }
+  .compare-table th, .compare-table td {
+    padding: 15px 12px;
+    font-size: 13px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .compare-table thead th {
+    background: rgba(255,255,255,0.04);
+    font-weight: 700;
+    font-size: 12px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.04em;
+  }
+  .compare-table thead th:last-child {
+    background: rgba(229,0,79,0.15);
+    color: var(--primary);
+  }
+  .compare-table td:first-child {
+    color: rgba(255,255,255,0.5);
+    font-weight: 500;
+    text-align: left;
+  }
+  .compare-table td:nth-child(2) { color: rgba(255,255,255,0.3); }
+  .compare-table td:last-child { color: var(--white); font-weight: 700; }
+  .compare-table .win { color: var(--green); font-weight: 800; }
+  .compare-table .lose { color: rgba(255,255,255,0.25); }
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-note {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* ══════════════════════════════
+     LEAD FORM — 하단 전환 영역
+     ══════════════════════════════ */
+  .lead-form-section {
+    background: linear-gradient(180deg, var(--primary) 0%, var(--primary-dark) 100%);
+    padding: 48px 24px;
+    text-align: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+  .lead-form-section::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 240px; height: 240px;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+  }
+  .form-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 16px;
+    border-radius: 24px;
+    margin-bottom: 20px;
+  }
+  .lead-form-section h2 {
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1.4;
+    letter-spacing: -0.04em;
+    margin-bottom: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .lead-form-section > p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 28px;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+  }
+  .form-box {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 28px 20px;
+    text-align: left;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  }
+  .form-box h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--gray-900);
+    margin-bottom: 4px;
+    letter-spacing: -0.03em;
+    text-align: center;
+  }
+  .form-box .form-sub {
+    font-size: 13px;
+    color: var(--gray-500);
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  /* ══════════════════════════════
+     TRUST — 리뷰 + 사진
+     ══════════════════════════════ */
+  .trust { background: var(--white); }
+
+  /* ─── AWARD-STYLE 성과 지표 ─── */
+  .award-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .award-ribbon {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    background: linear-gradient(90deg, #8B6914 0%, #C9A227 50%, #8B6914 100%);
+    color: #FFF8DC;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    border-radius: 20px;
+    box-shadow: 0 4px 14px rgba(201,162,39,0.35);
+    margin-bottom: 10px;
+  }
+  .award-ribbon .trophy-icon { font-size: 14px; }
+  .award-header h3 {
+    font-size: 18px;
+    font-weight: 900;
+    color: var(--gray-900);
+    letter-spacing: -0.03em;
+    line-height: 1.45;
+  }
+
+  .trust-stats {
+    display: flex;
+    gap: 10px;
+    margin: 22px 0 28px;
+    padding: 24px 14px 20px;
+    background: linear-gradient(180deg, #FFFCEF 0%, #FFF5D4 45%, #FFFBE8 100%);
+    border: 1.5px solid #E8C466;
+    border-radius: 16px;
+    position: relative;
+    box-shadow:
+      0 8px 28px rgba(201,162,39,0.18),
+      inset 0 1px 0 rgba(255,255,255,0.8);
+  }
+  .trust-stats::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg,
+      transparent 0%,
+      #C9A227 20%,
+      #FFE58A 50%,
+      #C9A227 80%,
+      transparent 100%);
+    border-radius: 16px 16px 0 0;
+  }
+  .trust-stats::after {
+    /* 수상 리본 꼬리 */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 14px;
+    background:
+      linear-gradient(135deg, transparent 49%, #8B6914 50%, transparent 51%),
+      linear-gradient(225deg, transparent 49%, #8B6914 50%, transparent 51%);
+    background-size: 50% 100%;
+    background-position: left top, right top;
+    background-repeat: no-repeat;
+    opacity: 0;
+  }
+  .trust-stat {
+    flex: 1;
+    text-align: center;
+    padding: 14px 6px 12px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFFBEA 100%);
+    border-radius: 12px;
+    border: 1px solid rgba(201,162,39,0.35);
+    position: relative;
+    box-shadow:
+      0 3px 10px rgba(201,162,39,0.12),
+      inset 0 1px 0 rgba(255,255,255,0.9);
+  }
+  .trust-stat .stat-crown {
+    display: inline-block;
+    font-size: 18px;
+    line-height: 1;
+    margin-bottom: 6px;
+    filter: drop-shadow(0 2px 4px rgba(201,162,39,0.4));
+  }
+  .trust-stat .number {
+    font-size: 26px;
+    font-weight: 900;
+    background: linear-gradient(180deg, #8B6914 0%, #C9A227 50%, #8B6914 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    margin-bottom: 4px;
+    font-family: 'Arial Black', system-ui, sans-serif;
+  }
+  .trust-stat .number .unit {
+    font-size: 14px;
+    font-weight: 800;
+    -webkit-text-fill-color: #8B6914;
+  }
+  .trust-stat .label {
+    font-size: 11px;
+    color: #5D4A10;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+  .trust-stat .label-sub {
+    display: block;
+    font-size: 9px;
+    color: #8B7D3E;
+    font-weight: 600;
+    margin-top: 2px;
+    letter-spacing: 0;
+  }
+  .reviews { display: flex; flex-direction: column; gap: 14px; }
+  .review {
+    background: var(--gray-50);
+    border-radius: var(--radius);
+    padding: 20px;
+    overflow: hidden;
+  }
+  .review-photos {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .review-photos::-webkit-scrollbar { display: none; }
+  .review-photo {
+    width: 100px; height: 100px;
+    background: var(--gray-300);
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    position: relative;
+    overflow: hidden;
+  }
+  .review-photo .photo-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.3));
+    padding: 4px 8px;
+    text-align: right;
+  }
+  .review-photo .photo-overlay span {
+    font-size: 9px;
+    color: var(--white);
+    font-weight: 600;
+  }
+  .review .stars {
+    color: #F59E0B;
+    font-size: 14px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+  }
+  .review p {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .review .author { font-size: 12px; color: var(--gray-500); font-weight: 600; }
+  .review .author .verified {
+    display: inline-block;
+    background: rgba(0,200,83,0.1);
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 6px;
+  }
+
+  /* ══════════════════════════════
+     PROCESS
+     ══════════════════════════════ */
+  .process { background: var(--gray-50); }
+  .steps { display: flex; flex-direction: column; gap: 0; }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    position: relative;
+    padding-bottom: 28px;
+  }
+  .step:last-child { padding-bottom: 0; }
+  .step-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .step-circle {
+    width: 40px; height: 40px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step-line {
+    width: 2px; flex: 1;
+    background: linear-gradient(180deg, var(--primary), rgba(229,0,79,0.1));
+    margin-top: 8px;
+    border-radius: 2px;
+  }
+  .step:last-child .step-line { display: none; }
+  .step-content { padding-top: 8px; }
+  .step-content h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .step-content p { font-size: 13px; color: var(--gray-500); line-height: 1.5; }
+
+  /* ══════════════════════════════
+     FAQ
+     ══════════════════════════════ */
+  .faq-section { background: var(--white); padding-bottom: 40px; }
+  .faq-list { display: flex; flex-direction: column; gap: 8px; }
+  .faq-item {
+    background: var(--gray-100);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .faq-item.open { background: var(--primary-light); }
+  .faq-q {
+    padding: 18px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    letter-spacing: -0.02em;
+    color: var(--gray-900);
+  }
+  .faq-q .icon-toggle {
+    width: 24px; height: 24px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: var(--primary);
+    transition: transform 0.3s, background 0.3s;
+    flex-shrink: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .faq-item.open .icon-toggle {
+    transform: rotate(45deg);
+    background: var(--primary);
+    color: var(--white);
+  }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .faq-a-inner {
+    padding: 0 20px 18px;
+    font-size: 14px;
+    color: var(--gray-500);
+    line-height: 1.7;
+  }
+
+  /* ══════════════════════════════
+     FINAL CTA
+     ══════════════════════════════ */
+  .final-cta {
+    background: radial-gradient(ellipse at top, #2a0818 0%, #0d0a0a 70%);
+    padding: 56px 24px 64px;
+    text-align: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+  .final-cta::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(229,0,79,0.12) 0%, transparent 40%);
+    animation: pulseGlow 4s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes pulseGlow {
+    0%, 100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.08); }
+  }
+  .final-cta-inner {
+    position: relative;
+    z-index: 2;
+  }
+  .final-cta h2 {
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1.4;
+    letter-spacing: -0.04em;
+    margin-bottom: 10px;
+  }
+  .final-cta h2 .accent { color: var(--gold); }
+  .final-cta p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 30px;
+    line-height: 1.65;
+  }
+  /* ─── Big Countdown Timer (Final CTA) ─── */
+  .big-timer-wrap { margin-top: 8px; }
+  .big-timer-label {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,200,0,0.3);
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+  .big-timer-label::before { content: '⏰  '; }
+  .big-timer-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 18px;
+    letter-spacing: -0.01em;
+    line-height: 1.55;
+  }
+  .big-timer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .timer-block {
+    flex: 1;
+    max-width: 90px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.03) 100%);
+    border: 1.5px solid rgba(255,200,0,0.25);
+    border-radius: 14px;
+    padding: 18px 6px 12px;
+    position: relative;
+    box-shadow:
+      0 8px 24px rgba(0,0,0,0.35),
+      inset 0 1px 0 rgba(255,255,255,0.08);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .timer-block::before {
+    content: '';
+    position: absolute;
+    top: 45%;
+    left: 6px;
+    right: 6px;
+    height: 1px;
+    background: rgba(255,255,255,0.08);
+  }
+  .timer-num {
+    display: block;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1;
+    color: #FFD700;
+    letter-spacing: -0.04em;
+    font-family: 'Arial Black', system-ui, sans-serif;
+    text-shadow:
+      0 0 20px rgba(255,215,0,0.55),
+      0 0 40px rgba(255,215,0,0.25);
+    animation: timerPulse 1s ease-in-out infinite;
+  }
+  @keyframes timerPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.85; }
+  }
+  .timer-unit {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.55);
+    margin-top: 8px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .timer-colon {
+    font-size: 40px;
+    font-weight: 900;
+    color: rgba(255,215,0,0.5);
+    line-height: 1;
+    padding-top: 22px;
+    animation: colonBlink 1s step-end infinite;
+  }
+  @keyframes colonBlink { 50% { opacity: 0.2; } }
+  .final-timer-note {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    font-weight: 500;
+    line-height: 1.6;
+    margin-top: 4px;
+  }
+  .final-timer-note strong {
+    color: var(--gold);
+    font-weight: 800;
+  }
+
+  /* ══════════════════════════════
+     FOOTER
+     ══════════════════════════════ */
+  .footer {
+    background: var(--gray-100);
+    padding: 32px 24px 120px;
+    text-align: center;
+  }
+  .footer-logo { font-size: 15px; font-weight: 800; color: var(--gray-500); margin-bottom: 6px; }
+  .footer p { font-size: 11px; color: var(--gray-500); line-height: 1.8; }
+  .footer .tel {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+  }
+
+  /* ══════════════════════════════
+     STICKY CTA
+     ══════════════════════════════ */
+  .cta-sticky {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    padding: 12px 20px 14px;
+    background: linear-gradient(180deg, rgba(255,255,255,0), var(--white) 25%);
+    z-index: 100;
+  }
+  .cta-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 17px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+    text-align: center;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+    box-shadow: 0 4px 20px rgba(229,0,79,0.35);
+    transition: transform 0.2s;
+    animation: pulse 2.5s infinite;
+  }
+  .cta-btn:active { transform: scale(0.97); }
+  .cta-btn .arrow { font-size: 18px; transition: transform 0.2s; }
+  .cta-btn:hover .arrow { transform: translateX(3px); }
+
+  /* ══════════════════════════════
+     MODAL
+     ══════════════════════════════ */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal-overlay.show { display: flex; }
+  .modal-box {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 40px 28px;
+    text-align: center;
+    max-width: 340px;
+    width: 90%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  }
+  .modal-box .check {
+    width: 64px; height: 64px;
+    background: var(--green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 32px;
+    color: var(--white);
+  }
+  .modal-box h3 { font-size: 20px; font-weight: 800; color: var(--gray-900); margin-bottom: 8px; }
+  .modal-box p { font-size: 14px; color: var(--gray-500); line-height: 1.6; margin-bottom: 24px; }
+  .modal-close {
+    padding: 14px 32px;
+    background: var(--gray-900);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ TOP BAR ═══ -->
+<nav class="top-bar">
+  <div class="logo"><span>LG</span>전자</div>
+  <a href="#lead-form" class="cta-sm">무료 상담 신청</a>
+</nav>
+
+<!-- ═══ 공식 인증 바 ═══ -->
+<div class="trust-bar">
+  <span class="trust-bar-icon">🏅</span>
+  <span>LG전자 공식 인증 상담센터 · 본사 직계약 · 직설치 · 직관리</span>
+</div>
+
+<!-- ═══ HERO + 인라인 상담 폼 ═══ -->
+<section class="hero">
+  <div class="hero-urgency-bar"><span class="dot"></span> 4월 공식 프로모션 진행중</div>
+  <h1>
+    <span class="sub-hook">LG 정수기 구독시</span>
+    <span class="highlight">최대 40만원 혜택</span>
+    <span class="hero-sub-line">설치 당일 바로 지급</span>
+  </h1>
+
+  <!-- 핸드폰 입금 알림 푸시 시각화 -->
+  <div class="deposit-visual">
+    <div class="phone-frame">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <div class="phone-status-bar">
+          <span>14:32</span>
+          <span class="battery">📶 📡 🔋</span>
+        </div>
+        <div class="phone-lock-info">
+          <div class="pl-date">4월 11일 목요일</div>
+          <div class="pl-time">14:32</div>
+        </div>
+        <div class="push-notif">
+          <div class="push-icon">₩</div>
+          <div class="push-body">
+            <div class="push-head">
+              <span class="push-app">KB국민은행</span>
+              <span class="push-time">지금</span>
+            </div>
+            <div class="push-title">입금 알림</div>
+            <div class="push-amount-line"><span class="amt">+400,000원</span> 입금</div>
+            <div class="push-sub">보낸이: LG전자 공식접수센터<br>잔액 1,523,400원</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="deposit-caption">설치 완료 당일 혜택 지급</p>
+  </div>
+
+  <div class="hero-benefits-mini">
+    <div class="hero-benefit-tag">
+      <span class="emoji">💰</span>
+      <span class="text">최대<span class="hl">40만원</span></span>
+    </div>
+    <div class="hero-benefit-tag">
+      <span class="emoji">🧊</span>
+      <span class="text">6개월<span class="hl">반값</span></span>
+    </div>
+    <div class="hero-benefit-tag">
+      <span class="emoji">🔄</span>
+      <span class="text">필터<span class="hl">무료</span></span>
+    </div>
+    <div class="hero-benefit-tag">
+      <span class="emoji">💳</span>
+      <span class="text">카드<span class="hl">할인</span></span>
+    </div>
+  </div>
+
+  <!-- ★ 히어로 바로 아래 상담 폼 ★ -->
+  <div class="hero-form">
+    <h3>30초 간편 상담 신청</h3>
+    <p class="form-sub">LG전자 공식 인증 상담센터 · 혜택 안내 전용</p>
+    <form id="heroForm" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>이름 <span class="required">*</span></label>
+          <input type="text" name="name" placeholder="홍길동" required>
+        </div>
+        <div class="form-group">
+          <label>연락처 <span class="required">*</span></label>
+          <input type="tel" name="phone" placeholder="010-0000-0000" required class="phone-input" inputmode="numeric">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>관심 모델 <span class="required">*</span></label>
+        <select name="model" class="model-select" required>
+          <option value="" disabled selected>관심 있는 정수기 종류를 선택해주세요</option>
+          <option value="얼음정수기">얼음정수기</option>
+          <option value="빌트인 정수기">빌트인 정수기</option>
+          <option value="냉온정수기">냉온정수기</option>
+          <option value="냉정수기">냉정수기</option>
+          <option value="아직 잘 모르겠어요">아직 잘 모르겠어요 (상담 후 결정)</option>
+        </select>
+      </div>
+      <div class="privacy-check">
+        <input type="checkbox" id="privacy1" required>
+        <label for="privacy1"><a href="#">개인정보 수집 및 이용</a>에 동의합니다. (필수)</label>
+      </div>
+      <button type="submit" class="form-submit">무료 상담 신청하기 &#8594;</button>
+    </form>
+    <div class="form-trust">
+      <span>🔒 정보 암호화</span>
+      <span>🏅 LG전자 공식</span>
+      <span>📞 상담 전용</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TOP PROMO CTA (히어로 바로 아래) ═══ -->
+<section class="final-cta reveal">
+  <div class="final-cta-inner">
+    <h2>4월 공식 프로모션<br><span class="accent">최대 40만원 혜택</span></h2>
+    <p>4월 한정 프로모션은 조기 마감될 수 있습니다.<br>지금 이 순간에도 상담이 접수되고 있어요.</p>
+    <div class="big-timer-wrap">
+      <div class="big-timer-label">⏰ LIMITED TIME OFFER</div>
+      <div class="big-timer-title">오늘 프로모션 마감까지</div>
+      <div class="big-timer">
+        <div class="timer-block">
+          <span class="timer-num" id="bigHours">--</span>
+          <span class="timer-unit">Hours</span>
+        </div>
+        <div class="timer-colon">:</div>
+        <div class="timer-block">
+          <span class="timer-num" id="bigMins">--</span>
+          <span class="timer-unit">Mins</span>
+        </div>
+        <div class="timer-colon">:</div>
+        <div class="timer-block">
+          <span class="timer-num" id="bigSecs">--</span>
+          <span class="timer-unit">Secs</span>
+        </div>
+      </div>
+      <p class="final-timer-note">※ 4월 한정 캐시백 혜택 · <strong>소진 시 조기 종료</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SOCIAL PROOF BAR ═══ -->
+<div class="social-proof">
+  <span class="icon">📈</span>
+  <p>최근 30일 <strong class="realtime-count" id="todayCount">4,372</strong>명이 LG전자 공식 상담을 받았습니다</p>
+</div>
+
+<!-- ═══ PAIN POINTS ═══ -->
+<section class="section pain reveal">
+  <div class="section-label">이런 고민, 있으셨나요?</div>
+  <h2 class="section-title">정수기 구매 전,<br>누구나 한 번쯤 하는 고민</h2>
+  <p class="section-subtitle">가격, 필터, 관리, 교체까지.<br>LG전자 구독이라면 이 모든 걱정이 한 번에 해결됩니다.</p>
+
+  <div class="pain-cards">
+    <div class="pain-card">
+      <div class="emoji">💸</div>
+      <div>
+        <h4>"처음 사자니 150만원이 부담되시죠?"</h4>
+        <p>WD722 얼음정수기 일시불가 292만원. 한 번에 지출하기엔 가계 부담이 큽니다. 구독은 초기 비용 0원으로 시작할 수 있습니다.</p>
+        <span class="pain-stat">일시불 최대 292만원 → 구독 0원 시작</span>
+      </div>
+    </div>
+    <div class="pain-card">
+      <div class="emoji">🔧</div>
+      <div>
+        <h4>"필터 교체 주기가 복잡해 놓치기 쉬우시죠?"</h4>
+        <p>헤비메탈 필터 6개월, 박테리아 멀티 필터 12개월. 주기마다 직접 구매·교체해야 합니다. 구독은 LG전자 공식 케어 매니저가 정기 방문합니다.</p>
+        <span class="pain-stat">LG전자 전문 케어 매니저 정기 방문</span>
+      </div>
+    </div>
+    <div class="pain-card">
+      <div class="emoji">🧾</div>
+      <div>
+        <h4>"매년 드는 필터·AS 비용도 신경 쓰이시죠?"</h4>
+        <p>자가관리 시 연간 필터 비용만 약 11.8만원. 보증기간 이후 고장 수리는 부품비와 출장비가 별도입니다. 구독은 필터·AS 모두 포함입니다.</p>
+        <span class="pain-stat">자가관리 필터 6년 70만원+</span>
+      </div>
+    </div>
+    <div class="pain-card">
+      <div class="emoji">🔄</div>
+      <div>
+        <h4>"오래된 정수기, 교체가 망설여지셨죠?"</h4>
+        <p>일시불로 산 정수기는 노후되어도 처분이 쉽지 않습니다. 구독은 약정 이후 최신 모델로 교체하거나 신제품으로 이관할 수 있습니다.</p>
+        <span class="pain-stat">약정 종료 후 신형 모델 이관 가능</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BENEFITS — 혜택 총정리 ═══ -->
+<section class="section benefits reveal">
+  <div class="section-label">혜택 총정리</div>
+  <h2 class="section-title">구독 신청 시<br>받을 수 있는 혜택</h2>
+  <p class="section-subtitle">4월 공식 프로모션 혜택을 한눈에 확인하세요.</p>
+
+  <div class="benefit-grid">
+    <div class="benefit-card featured">
+      <span class="emoji">🎁</span>
+      <h4>최대 40만원</h4>
+      <p>얼음정수기 기준 현금성 혜택<br>설치 완료일 지급</p>
+    </div>
+    <div class="benefit-card">
+      <span class="emoji">🧊</span>
+      <h4>6개월 반값</h4>
+      <p>첫 6개월간<br>월 렌탈료 50% 할인</p>
+    </div>
+    <div class="benefit-card">
+      <span class="emoji">🔄</span>
+      <h4>필터 무상</h4>
+      <p>필터 · 소모품 교체<br>LG전자 케어 포함</p>
+    </div>
+    <div class="benefit-card">
+      <span class="emoji">🔀</span>
+      <h4>타사 보상</h4>
+      <p>타사 정수기 사용 중이면<br>2만원 추가 할인</p>
+    </div>
+    <div class="benefit-card">
+      <span class="emoji">💳</span>
+      <h4>제휴카드 할인</h4>
+      <p>제휴카드 결제 시<br>월 렌탈료 추가 할인</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 구독 vs 일시불 6년 총비용 비교표 (WD722 기준) ═══ -->
+<section class="section subscribe-compare reveal">
+  <div class="section-label">구독 vs 일시불</div>
+  <h2 class="section-title">얼음정수기로 알아보는<br>6년 총비용 비교</h2>
+  <p class="section-subtitle">LG전자 공식 판매가·자가관리 필터가 기준,<br>실제 숫자로 비교해보세요.</p>
+
+  <div class="sub-table-wrap">
+    <table class="sub-table">
+      <thead>
+        <tr>
+          <th>항목</th>
+          <th>일시불 구매</th>
+          <th>구독 (6년) ✓</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="col-label">초기 비용</td>
+          <td class="col-lump">2,926,000원<small>LG전자 할인가</small></td>
+          <td class="col-sub">0원<small>등록비 · 설치비 무료</small></td>
+        </tr>
+        <tr>
+          <td class="col-label">월 비용<br>(6년 약정)</td>
+          <td class="col-lump">0원<small>이미 지불</small></td>
+          <td class="col-sub price-highlight">
+            <span class="price-old">월 51,900원</span>
+            <span class="price-main">월 25,950원~</span>
+            <small>첫 6개월 반값</small>
+          </td>
+        </tr>
+        <tr>
+          <td class="col-label">필터 교체<br>(6년)</td>
+          <td class="col-lump">약 708,600원<small>직접 구매·교체</small></td>
+          <td class="col-sub">포함 (0원)<small>LG전자 케어 포함</small></td>
+        </tr>
+        <tr>
+          <td class="col-label">정기 관리</td>
+          <td class="col-lump">직접 관리<small>별도 서비스 비용</small></td>
+          <td class="col-sub">LG전자 케어 매니저<small>6개월 1회 방문</small></td>
+        </tr>
+        <tr>
+          <td class="col-label">고장 · AS</td>
+          <td class="col-lump">보증 이후 유상<small>부품비+출장비</small></td>
+          <td class="col-sub">기간 내 무상<small>LG전자 공식 AS</small></td>
+        </tr>
+        <tr>
+          <td class="col-label">현금성 혜택</td>
+          <td class="col-lump">해당 없음<small>-</small></td>
+          <td class="col-sub">최대 40만원<small>설치 당일 지급</small></td>
+        </tr>
+        <tr class="highlight-row">
+          <td class="col-label">6년 실질<br>총비용</td>
+          <td class="col-lump">약 3,634,600원</td>
+          <td class="col-sub">약 3,181,100원</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sub-verdict">
+    <strong>구독으로 45만원 절약!</strong>
+  </div>
+  <p class="sub-verdict-note">필터 · 정기관리 · AS까지 LG전자 케어가 전액 포함된 실질 비용 기준입니다.</p>
+
+  <div style="font-size:11px;color:var(--gray-500);line-height:1.6;margin-top:16px;padding:12px;background:var(--gray-50);border-radius:8px;">
+    ※ 기준: LG전자 오브제컬렉션 얼음정수기 WD722R(K/H/E) / LG전자 공식 판매가 2,926,000원 / 월 렌탈료 51,900원 (6년 의무·단품 기준) × 72개월 = 3,736,800원 / 6개월 반값 할인(2~7회차) -155,700원 / 현금성 캐시백 -400,000원 / 자가관리 필터: 헤비메탈 필터(6개월) 40,300원 × 12회 + 박테리아 멀티 필터(12개월) 37,500원 × 6회 = 약 708,600원  </div>
+</section>
+
+<!-- ═══ 중간 LEAD FORM (Form #2) ═══ -->
+<section class="lead-form-section reveal" id="mid-form">
+  <div class="form-badge">📋 30초 간편 상담</div>
+  <h2>비교해보니 구독이 답이었다면<br>지금 바로 혜택 받으세요</h2>
+  <p>LG전자 공식 상담센터에서<br>맞춤 모델과 최대 40만원 캐시백을 안내드립니다.</p>
+
+  <div class="form-box">
+    <h3>무료 상담 신청서</h3>
+    <p class="form-sub">혜택 안내 전용 · 부담 없이 상담받으세요</p>
+
+    <form id="midForm" onsubmit="handleSubmit(event)">
+      <div class="form-group">
+        <label>이름 <span class="required">*</span></label>
+        <input type="text" name="name" placeholder="홍길동" required>
+      </div>
+      <div class="form-group">
+        <label>연락처 <span class="required">*</span></label>
+        <input type="tel" name="phone" placeholder="010-0000-0000" required class="phone-input" inputmode="numeric">
+      </div>
+      <div class="form-group">
+        <label>관심 모델 <span class="required">*</span></label>
+        <select name="model" class="model-select" required>
+          <option value="" disabled selected>관심 있는 정수기 종류를 선택해주세요</option>
+          <option value="얼음정수기">얼음정수기</option>
+          <option value="빌트인 정수기">빌트인 정수기</option>
+          <option value="냉온정수기">냉온정수기</option>
+          <option value="냉정수기">냉정수기</option>
+          <option value="아직 잘 모르겠어요">아직 잘 모르겠어요 (상담 후 결정)</option>
+        </select>
+      </div>
+      <div class="privacy-check">
+        <input type="checkbox" id="privacy3" required>
+        <label for="privacy3"><a href="#">개인정보 수집 및 이용</a>에 동의합니다. (필수)</label>
+      </div>
+      <button type="submit" class="form-submit">무료 상담 신청하기 &#8594;</button>
+    </form>
+  </div>
+</section>
+
+<!-- ═══ TRUST — 구독 후기 ═══ -->
+<section class="section trust reveal">
+  <div class="section-label">실제 구독자 후기</div>
+  <h2 class="section-title">많은 분들이<br>LG전자 구독을 선택했습니다</h2>
+  <p class="section-subtitle">숫자로 증명된 LG정수기 구독</p>
+
+  <div class="trust-stats">
+    <div class="trust-stat">
+      <div class="stat-crown">🏆</div>
+      <div class="number"><span class="count-up" data-target="96" data-suffix="">0</span><span class="unit">%</span></div>
+      <div class="label">상담 만족률<span class="label-sub">4월 자체 집계</span></div>
+    </div>
+    <div class="trust-stat">
+      <div class="stat-crown">🥇</div>
+      <div class="number"><span class="count-up" data-target="312" data-suffix="">0</span><span class="unit">만</span></div>
+      <div class="label">누적 판매량<span class="label-sub">LG전자 정수기 누적</span></div>
+    </div>
+    <div class="trust-stat">
+      <div class="stat-crown">🎖️</div>
+      <div class="number"><span class="count-up" data-target="4372" data-suffix="" data-format="comma">0</span><span class="unit">+</span></div>
+      <div class="label">월 상담 건수<span class="label-sub">월평균 상담 문의</span></div>
+    </div>
+  </div>
+
+  <div class="reviews">
+    <div class="review">
+      <div class="review-photos">
+        <div class="review-photo" style="background: linear-gradient(135deg, #f0f4f8, #d9e2ec);">
+          🧊
+          <div class="photo-overlay"><span>설치 완료</span></div>
+        </div>
+        <div class="review-photo" style="background: linear-gradient(135deg, #e8f5e9, #c8e6c9);">
+          💰
+          <div class="photo-overlay"><span>비용 절약</span></div>
+        </div>
+        <div class="review-photo" style="background: linear-gradient(135deg, #fce4ec, #f8bbd0);">
+          ✨
+          <div class="photo-overlay"><span>디자인 만족</span></div>
+        </div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p>"처음엔 일시불이 낫다고 생각했는데, 필터값과 수리비를 따져보니 구독이 훨씬 합리적이었습니다. 292만원을 한 번에 지출하는 것보다 월 납부가 부담이 적고, 관리까지 포함이라 만족스럽습니다."</p>
+      <div class="author">30대 주부 김○○님 · 오브제 얼음정수기 WD722 <span class="verified">인증 구매</span></div>
+    </div>
+
+    <div class="review">
+      <div class="review-photos">
+        <div class="review-photo" style="background: linear-gradient(135deg, #e3f2fd, #bbdefb);">
+          🔧
+          <div class="photo-overlay"><span>정기 관리</span></div>
+        </div>
+        <div class="review-photo" style="background: linear-gradient(135deg, #fff3e0, #ffe0b2);">
+          🏠
+          <div class="photo-overlay"><span>거실 설치</span></div>
+        </div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p>"일시불로 구매했던 정수기는 필터 교체 주기를 놓쳐 물맛이 변했던 경험이 있었습니다. LG전자 케어 매니저가 정기 방문해 필터 교체와 살균을 진행해주시니 따로 신경 쓸 일이 없어 편리합니다."</p>
+      <div class="author">40대 직장인 이○○님 · 맞춤출수 정수기 WD523V <span class="verified">인증 구매</span></div>
+    </div>
+
+    <div class="review">
+      <div class="review-photos">
+        <div class="review-photo" style="background: linear-gradient(135deg, #f3e5f5, #e1bee7);">
+          🔄
+          <div class="photo-overlay"><span>신형 교체</span></div>
+        </div>
+        <div class="review-photo" style="background: linear-gradient(135deg, #e8eaf6, #c5cae9);">
+          👨‍👩‍👧
+          <div class="photo-overlay"><span>가족 만족</span></div>
+        </div>
+        <div class="review-photo" style="background: linear-gradient(135deg, #e0f7fa, #b2ebf2);">
+          💯
+          <div class="photo-overlay"><span>추천</span></div>
+        </div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p>"5년 전 일시불로 구매한 정수기 처분이 고민이었는데, 구독으로 전환하니 기존 제품은 수거되고 최신형으로 교체되었습니다. 소모품과 AS가 포함된 구독이 결과적으로 더 합리적인 선택이었습니다."</p>
+      <div class="author">30대 신혼부부 박○○님 · 듀얼 냉온정수기 WU923A <span class="verified">인증 구매</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LG 위생·기능 차별성 섹션 ═══ -->
+<section class="section hygiene reveal">
+  <div class="hygiene-headline">
+    <div class="badge">LG전자 기술력</div>
+    <div class="section-label">위생 · 기능</div>
+    <h2 class="section-title">눈에 보이지 않는 곳까지<br>LG전자는 다릅니다</h2>
+    <p class="section-subtitle">물이 닿는 모든 유로를 스테인리스로 설계했습니다.<br>보이지 않는 위생까지 꼼꼼하게 관리합니다.</p>
+  </div>
+
+  <!-- 타사 vs 자사 비교 카드 리스트 -->
+  <div class="tech-compare-list">
+
+    <!-- 1) 얼음 보관 방식 (가장 먼저) -->
+    <div class="tech-compare-card featured">
+      <div class="tcc-header">
+        <div class="tcc-title">🧊 얼음 냉동보관 vs 상온 보관</div>
+        <span class="tcc-badge">LG ONLY</span>
+      </div>
+      <div class="tcc-vs-wrap">
+        <div class="tcc-side others">
+          <div class="tcc-img">
+            <span class="tcc-img-label">타사</span>
+            💧
+          </div>
+          <div class="tcc-side-title">타사 정수기</div>
+          <div class="tcc-side-desc">얼음을 상온 보관<br>시간 경과 시 녹음 발생</div>
+        </div>
+        <div class="tcc-vs-divider">VS</div>
+        <div class="tcc-side lg">
+          <div class="tcc-img">
+            <span class="tcc-img-label">LG전자</span>
+            🧊
+          </div>
+          <div class="tcc-side-title">LG전자 퓨리케어</div>
+          <div class="tcc-side-desc">얼음을 냉동 보관<br>제빙 직후부터 신선</div>
+        </div>
+      </div>
+      <p class="tcc-note">※ 국내 정수기 중 얼음 냉동보관은 <strong>LG전자 퓨리케어가 유일</strong>합니다.</p>
+    </div>
+
+    <!-- 2) 올스테인리스 유로 -->
+    <div class="tech-compare-card">
+      <div class="tcc-header">
+        <div class="tcc-title">🦠 올스테인리스 유로 vs 플라스틱 유로</div>
+      </div>
+      <div class="tcc-vs-wrap">
+        <div class="tcc-side others">
+          <div class="tcc-img">
+            <span class="tcc-img-label">타사</span>
+            🧪
+          </div>
+          <div class="tcc-side-title">타사 정수기</div>
+          <div class="tcc-side-desc">플라스틱 유로 사용<br>세균 번식 우려</div>
+        </div>
+        <div class="tcc-vs-divider">VS</div>
+        <div class="tcc-side lg">
+          <div class="tcc-img">
+            <span class="tcc-img-label">LG전자</span>
+            ⚙️
+          </div>
+          <div class="tcc-side-title">LG전자 퓨리케어</div>
+          <div class="tcc-side-desc">물 닿는 유로 전체<br>올스테인리스 설계</div>
+        </div>
+      </div>
+      <p class="tcc-note">물이 닿는 내부 유로 전체를 스테인리스로 설계하여,<br><strong>세균 번식 환경을 최소화</strong>합니다.</p>
+    </div>
+
+    <!-- 3) 미세플라스틱 -->
+    <div class="tech-compare-card">
+      <div class="tcc-header">
+        <div class="tcc-title">🔬 미세플라스틱 걱정 원천 차단</div>
+      </div>
+      <div class="tcc-vs-wrap">
+        <div class="tcc-side others">
+          <div class="tcc-img">
+            <span class="tcc-img-label">타사</span>
+            ⚠️
+          </div>
+          <div class="tcc-side-title">타사 정수기</div>
+          <div class="tcc-side-desc">플라스틱 유로에서<br>미세플라스틱 발생 가능</div>
+        </div>
+        <div class="tcc-vs-divider">VS</div>
+        <div class="tcc-side lg">
+          <div class="tcc-img">
+            <span class="tcc-img-label">LG전자</span>
+            💧
+          </div>
+          <div class="tcc-side-title">LG전자 퓨리케어</div>
+          <div class="tcc-side-desc">스테인리스 유로로<br>발생 요인 원천 차단</div>
+        </div>
+      </div>
+      <p class="tcc-note">플라스틱 유로 대신 스테인리스 유로로<br><strong>미세플라스틱 발생 요인을 차단</strong>합니다.</p>
+    </div>
+
+  </div>
+
+  <!-- 하단: 추가 위생 기능 (고온살균 + UV살균) -->
+  <div class="tech-extra-title">+ 이중 살균 시스템</div>
+  <div class="tech-extra-grid">
+    <div class="tech-extra-card">
+      <span class="te-icon">🔥</span>
+      <h4>자가 고온 살균</h4>
+      <p>버튼 조작만으로<br>내부 고온 살균 가능</p>
+    </div>
+    <div class="tech-extra-card">
+      <span class="te-icon">💜</span>
+      <h4>UV 살균 기능</h4>
+      <p>자외선으로 출수구<br>주변까지 위생 관리</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCT SHOWCASE ═══ -->
+<section class="section products reveal">
+  <div class="section-label">인기 모델</div>
+  <h2 class="section-title">가장 많이 상담받으시는<br>LG 정수기 TOP 3</h2>
+  <p class="section-subtitle">원하는 모델을 선택하시면 맞춤 혜택을 안내드립니다.</p>
+
+  <div class="product-scroll">
+    <div class="product-card" onclick="selectModel('오브제컬렉션 얼음정수기 WD722')">
+      <div class="best-badge">BEST</div>
+      <div class="product-icon">🧊</div>
+      <div class="product-info">
+        <h4>오브제컬렉션 얼음정수기</h4>
+        <p class="model-code">WD722R · 냉수 · 온수 · 정수 · 얼음</p>
+        <div class="price"><span class="original">월 51,900원</span>월 25,950원~</div>
+        <div class="desc">얼음 · 냉수 · 온수 · 정수 일체형<br>국내 유일 얼음 냉동보관 · 자가 고온 살균</div>
+        <div class="cashback-tag">💰 현금성 캐시백 최대 <strong>40만원</strong></div>
+      </div>
+    </div>
+    <div class="product-card" onclick="selectModel('듀얼 냉온정수기 WU923')">
+      <div class="hot-badge">HOT</div>
+      <div class="product-icon">🚰</div>
+      <div class="product-info">
+        <h4>퓨리케어 듀얼 냉온정수기</h4>
+        <p class="model-code">WU923A · 냉수 · 온수 · 정수</p>
+        <div class="price"><span class="original">월 36,900원</span>월 18,450원~</div>
+        <div class="desc">듀얼 출수구 · 2가지 물줄기 선택<br>4인 이상 가족형 · 스테디셀러</div>
+        <div class="cashback-tag">💰 현금성 캐시백 최대 <strong>25만원</strong></div>
+      </div>
+    </div>
+    <div class="product-card" onclick="selectModel('맞춤출수 정수기 WD523V')">
+      <div class="product-icon">💧</div>
+      <div class="product-info">
+        <h4>퓨리케어 맞춤출수 정수기</h4>
+        <p class="model-code">WD523V · 냉수 · 초고온수 · 정수</p>
+        <div class="price"><span class="original">월 32,900원</span>월 16,450원~</div>
+        <div class="desc">원하는 온도 · 용량 맞춤 출수<br>100℃ 초고온수 · 5가지 컬러</div>
+        <div class="cashback-tag">💰 현금성 캐시백 최대 <strong>20만원</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-note">
+    ※ 월 렌탈료는 6년 의무·단품 계약 기준입니다. 첫 6개월 반값 할인이 적용되어 2~7회차 월 요금이 표기된 금액부터 시작합니다.
+  </div>
+</section>
+
+<!-- ═══ LG 공식 대행사 신뢰 섹션 (톤다운) ═══ -->
+<section class="section official reveal">
+  <div class="official-hero">
+    <div class="official-hero-inner">
+      <span class="official-hq-tag"><span class="dot"></span>LG ELECTRONICS HQ</span>
+      <h2 class="alert-title">LG전자 본사와 <span class="accent">직접 계약</span>하는<br>공식 구독 인증점입니다</h2>
+      <div class="official-hero-meta">
+        <span>🏢 본사 직계약</span>
+        <span>🛠 본사 직설치</span>
+        <span>🔧 본사 직관리</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="official-benefits">
+    <div class="ob-item">
+      <span class="ob-icon">🏭</span>
+      <div>
+        <h4>LG전자 본사 직설치</h4>
+        <p>LG전자 소속 전문 기사님이 직접 방문해 설치를 진행합니다.</p>
+      </div>
+    </div>
+    <div class="ob-item">
+      <span class="ob-icon">🔧</span>
+      <div>
+        <h4>LG전자 직관리 · 직AS</h4>
+        <p>정기 필터 교체, 살균 관리, 고장 수리 모두 LG전자 본사가 책임집니다.</p>
+      </div>
+    </div>
+    <div class="ob-item">
+      <span class="ob-icon">📋</span>
+      <div>
+        <h4>LG전자 공식 계약</h4>
+        <p>계약 주체가 LG전자이므로 상담센터를 통해도 본사 직계약과 동일합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="official-badge-bar">
+    <span class="ob-badge">🏅 LG전자 공식 인증 상담센터</span>
+    <span class="ob-badge">📄 본사 직계약 · 직설치 · 직관리</span>
+  </div>
+</section>
+
+<!-- ═══ 결합 유도 섹션 (공기청정기 + 에어컨만) ═══ -->
+<section class="section combo reveal">
+  <div class="combo-header">
+    <div class="combo-badge">💡 더 합리적인 선택</div>
+    <h2 class="section-title">LG전자 가전 결합 시<br><span style="color:var(--primary)">구독료 5% 추가 할인</span></h2>
+    <p class="section-subtitle">정수기에 공기청정기 또는 에어컨을 함께 구독하시면<br>월 렌탈료가 더 낮아집니다.</p>
+  </div>
+
+  <div class="combo-visual">
+    <div class="combo-equation">
+      <div class="combo-item active">
+        <span class="combo-icon">🚰</span>
+        <span class="combo-name">정수기</span>
+      </div>
+      <span class="combo-plus">+</span>
+      <div class="combo-item">
+        <span class="combo-icon">🌬️</span>
+        <span class="combo-name">공기청정기</span>
+      </div>
+      <span class="combo-plus">or</span>
+      <div class="combo-item">
+        <span class="combo-icon">❄️</span>
+        <span class="combo-name">에어컨</span>
+      </div>
+      <span class="combo-equal">=</span>
+      <div class="combo-result">
+        <span class="combo-discount">5%↓</span>
+        <span class="combo-result-text">매월 할인</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="combo-cards">
+    <div class="combo-card">
+      <div class="cc-icon">🌬️</div>
+      <div class="cc-info">
+        <h4>LG 퓨리케어 360˚ 공기청정기</h4>
+        <p class="cc-price">월 39,900원~</p>
+        <p class="cc-desc">AS305 · 360° 청정 · 미세먼지 · 바이러스 제거</p>
+      </div>
+      <div class="cc-tag">최저가</div>
+    </div>
+    <div class="combo-card">
+      <div class="cc-icon">❄️</div>
+      <div class="cc-info">
+        <h4>LG 휘센 벽걸이 에어컨</h4>
+        <p class="cc-price">월 25,900원~</p>
+        <p class="cc-desc">듀얼 인버터 · 저소음 · 공기청정 겸용</p>
+      </div>
+      <div class="cc-tag">최저가</div>
+    </div>
+  </div>
+
+  <div class="combo-tip">
+    <div class="tip-icon">📌</div>
+    <div>
+      <h4>결합 시 혜택이 더 커집니다</h4>
+      <p>2개 이상 결합 시 월 렌탈료 5% 할인이 적용됩니다.<br>상담 시 구성에 맞는 최적 조합을 안내드립니다.</p>
+    </div>
+  </div>
+
+  <a href="#lead-form" class="combo-cta">결합 할인 상담받기 →</a>
+</section>
+
+<!-- ═══ PROCESS — 신청 방법 ═══ -->
+<section class="section process reveal">
+  <div class="section-label">신청 방법</div>
+  <h2 class="section-title">3초면 끝나는 상담 신청!</h2>
+  <p class="section-subtitle">복잡한 과정 없이 바로 혜택을 확인하세요.</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-left">
+        <div class="step-circle">1</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <h4>상담 신청</h4>
+        <p>이름 · 연락처 · 관심 모델만 입력 (약 30초)</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-left">
+        <div class="step-circle">2</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <h4>LG전자 공식 상담</h4>
+        <p>고객님의 상황에 맞는 모델과 혜택을 안내드립니다</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-left">
+        <div class="step-circle">3</div>
+      </div>
+      <div class="step-content">
+        <h4>혜택 확인 후 결정</h4>
+        <p>마음에 드실 경우에만 가입하시면 됩니다</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 하단 LEAD FORM (Form #3) ═══ -->
+<section class="lead-form-section reveal" id="lead-form">
+  <div class="form-badge">📋 마지막 한 단계만 남았어요</div>
+  <h2>이름과 연락처만 남겨주세요<br>1:1 구독 매니저 전담 매칭</h2>
+  <p>복잡한 과정 없이 30초면 끝납니다.<br>LG전자 공식 상담센터에서 맞춤 혜택을 안내드립니다.</p>
+
+  <div class="form-box">
+    <h3>무료 상담 신청서</h3>
+    <p class="form-sub">혜택 안내 전용 · 부담 없이 상담받으세요</p>
+
+    <form id="consultForm" onsubmit="handleSubmit(event)">
+      <div class="form-group">
+        <label>이름 <span class="required">*</span></label>
+        <input type="text" name="name" placeholder="홍길동" required>
+      </div>
+      <div class="form-group">
+        <label>연락처 <span class="required">*</span></label>
+        <input type="tel" name="phone" placeholder="010-0000-0000" required class="phone-input" inputmode="numeric">
+      </div>
+      <div class="form-group">
+        <label>관심 모델 <span class="required">*</span></label>
+        <select name="model" class="model-select" required>
+          <option value="" disabled selected>관심 있는 정수기 종류를 선택해주세요</option>
+          <option value="얼음정수기">얼음정수기</option>
+          <option value="빌트인 정수기">빌트인 정수기</option>
+          <option value="냉온정수기">냉온정수기</option>
+          <option value="냉정수기">냉정수기</option>
+          <option value="아직 잘 모르겠어요">아직 잘 모르겠어요 (상담 후 결정)</option>
+        </select>
+      </div>
+      <div class="privacy-check">
+        <input type="checkbox" id="privacy2" required>
+        <label for="privacy2"><a href="#">개인정보 수집 및 이용</a>에 동의합니다. (필수)</label>
+      </div>
+      <button type="submit" class="form-submit">무료 상담 신청하기 &#8594;</button>
+    </form>
+    <div class="form-trust">
+      <span>🔒 정보 암호화</span>
+      <span>📵 스팸 없음</span>
+      <span>✅ LG전자 공식 상담</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ FAQ ═══ -->
+<section class="section faq-section reveal">
+  <div class="section-label">자주 묻는 질문</div>
+  <h2 class="section-title">궁금한 점이 있으신가요?</h2>
+  <p class="section-subtitle">가장 많이 문의 주시는 질문을 모았습니다.</p>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q">상담 신청하면 바로 가입되나요? <span class="icon-toggle">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">상담 신청은 혜택 안내를 위한 연락 동의이며, 자동 가입이 아닙니다. 상담 후 마음에 드시면 그때 결정하시면 됩니다.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">40만원 혜택은 어떻게 받나요? <span class="icon-toggle">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">얼음정수기 기준 최대 40만원의 현금성 혜택이 설치 완료일에 지급됩니다. 모델, 약정 기간, 결제 조건에 따라 상세 금액이 달라지며, 상담 시 정확한 혜택을 안내드립니다.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">타사 정수기를 사용 중입니다. 교체 가능한가요? <span class="icon-toggle">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">네, 가능합니다. 타사 정수기 이용 고객님께는 보상 할인 2만원이 추가 적용되며, 기존 정수기 해지 및 철거까지 함께 안내드립니다.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">올스테인리스 유로가 왜 중요한가요? <span class="icon-toggle">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">플라스틱 유로는 시간이 지나면서 미세플라스틱이 발생할 수 있습니다. LG전자 퓨리케어는 물이 닿는 모든 유로를 스테인리스로 설계해 이러한 요인을 차단했습니다.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">구독과 일시불 중 어느 쪽이 더 유리한가요? <span class="icon-toggle">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">WD722 얼음정수기 기준, 6년 실질 총비용을 비교하면 구독이 약 45만원 더 합리적입니다. 단순 금액 차이에 더해 필터 교체·정기 관리·AS·캐시백 40만원이 모두 포함되며, 초기 비용 0원으로 시작할 수 있어 대부분의 고객님이 구독을 선택하십니다.</div></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">여기는 LG전자 본사인가요, 대행사인가요? <span class="icon-toggle">+</span></div>
+      <div class="faq-a"><div class="faq-a-inner">저희는 LG전자 본사 직계약 공식 인증 상담센터입니다. 상담은 저희가 진행하지만, 고객님의 계약 주체는 LG전자 본사이며, 설치·관리·AS 모두 LG전자 본사가 직접 진행합니다.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-logo">LG전자 공식 인증 상담센터</div>
+  <p>상담 운영: 365일 (09:00~21:00)<br>※ 4월 한정 공식 프로모션 · 소진 시 조기 종료<br>본 상담센터는 LG전자 본사 직계약 공식 인증 파트너입니다.</p>
+  <a href="tel:1644-2173" class="tel">📞 1644-2173</a>
+</footer>
+
+<!-- ═══ STICKY CTA ═══ -->
+<div class="cta-sticky">
+  <a href="#lead-form" class="cta-btn">
+    최대 40만원 혜택 받기 <span class="arrow">&#8594;</span>
+  </a>
+</div>
+
+<!-- ═══ SUCCESS MODAL ═══ -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal-box">
+    <div class="check">✓</div>
+    <h3>신청이 접수되었습니다</h3>
+    <p>LG전자 공식 상담센터에서<br>빠른 시일 내 연락드리겠습니다.<br>맞춤 혜택 안내까지 잠시만 기다려주세요.</p>
+    <button class="modal-close" onclick="closeModal()">확인</button>
+  </div>
+</div>
+
+<script>
+  // FAQ Accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const answer = item.querySelector('.faq-a');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-a').style.maxHeight = '0';
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Countdown timer
+  (function() {
+    function updateCountdown() {
+      const now = new Date();
+      const end = new Date(now);
+      end.setHours(23, 59, 59, 0);
+      const diff = Math.max(0, Math.floor((end - now) / 1000));
+      const h = String(Math.floor(diff / 3600)).padStart(2, '0');
+      const m = String(Math.floor((diff % 3600) / 60)).padStart(2, '0');
+      const s = String(diff % 60).padStart(2, '0');
+      const el = document.getElementById('countdown2');
+      if (el) el.textContent = h + ':' + m + ':' + s;
+      const hEl = document.getElementById('bigHours');
+      const mEl = document.getElementById('bigMins');
+      const sEl = document.getElementById('bigSecs');
+      if (hEl) hEl.textContent = h;
+      if (mEl) mEl.textContent = m;
+      if (sEl) sEl.textContent = s;
+      if (diff > 0) setTimeout(updateCountdown, 1000);
+    }
+    updateCountdown();
+  })();
+
+  // Real-time count
+  (function() {
+    const el = document.getElementById('todayCount');
+    if (!el) return;
+    let base = 4372;
+    setInterval(() => {
+      if (Math.random() > 0.7) {
+        base += 1;
+        el.textContent = base.toLocaleString();
+        el.style.animation = 'none';
+        el.offsetHeight;
+        el.style.animation = 'countPulse 0.5s';
+      }
+    }, 8000);
+  })();
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Count-up animation (0 → target)
+  (function() {
+    const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+    function animateCountUp(el) {
+      const target = parseInt(el.dataset.target, 10) || 0;
+      const useComma = el.dataset.format === 'comma';
+      const duration = 1800;
+      const start = performance.now();
+      function tick(now) {
+        const progress = Math.min(1, (now - start) / duration);
+        const eased = easeOutCubic(progress);
+        const value = Math.floor(target * eased);
+        el.textContent = useComma ? value.toLocaleString() : value;
+        if (progress < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          el.textContent = useComma ? target.toLocaleString() : target;
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !entry.target.dataset.counted) {
+          entry.target.dataset.counted = '1';
+          animateCountUp(entry.target);
+          countObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.count-up').forEach(el => countObserver.observe(el));
+  })();
+
+  // Product model selection → 폼으로 스크롤
+  function selectModel(modelName) {
+    document.querySelectorAll('.product-card').forEach(c => c.classList.remove('selected'));
+    event.currentTarget.classList.add('selected');
+    // 모든 모델 셀렉트 동기화
+    document.querySelectorAll('.model-select').forEach(sel => {
+      for (let opt of sel.options) {
+        if (opt.value === modelName) { sel.value = modelName; break; }
+      }
+    });
+    document.getElementById('lead-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  // Form submission
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const name = form.name.value;
+    const phone = form.phone.value;
+    const model = form.model.value;
+    const privacyChecked = form.querySelector('input[type="checkbox"]').checked;
+    if (!name || !phone || !model || !privacyChecked) {
+      alert('모든 필수 항목을 입력해주세요.');
+      return;
+    }
+    document.getElementById('successModal').classList.add('show');
+    form.reset();
+  }
+
+  function closeModal() {
+    document.getElementById('successModal').classList.remove('show');
+  }
+
+  // Phone auto-format
+  document.querySelectorAll('.phone-input').forEach(input => {
+    input.addEventListener('input', function(e) {
+      let val = e.target.value.replace(/[^0-9]/g, '');
+      if (val.length > 3 && val.length <= 7) {
+        val = val.slice(0, 3) + '-' + val.slice(3);
+      } else if (val.length > 7) {
+        val = val.slice(0, 3) + '-' + val.slice(3, 7) + '-' + val.slice(7, 11);
+      }
+      e.target.value = val;
+    });
+  });
+
+  // Smooth scroll for all anchor links to lead-form
+  document.querySelectorAll('a[href="#lead-form"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('lead-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+
+</body>
+</html>
