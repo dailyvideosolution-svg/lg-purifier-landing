@@ -1083,6 +1083,22 @@
   .benefit-card.featured h4 { color: var(--white); font-size: 28px; }
   .benefit-card.featured p { color: rgba(255,255,255,0.85); font-size: 14px; }
   .benefit-card.featured .emoji { font-size: 44px; }
+  .stacked-cards {
+    position: relative;
+    width: 160px;
+    height: 90px;
+    margin: 0 auto 14px;
+  }
+  .stacked-cards img {
+    position: absolute;
+    width: 130px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+  .stacked-cards img:nth-child(1) { top: 0; left: 0; transform: rotate(-6deg); z-index: 1; }
+  .stacked-cards img:nth-child(2) { top: 4px; left: 14px; transform: rotate(-2deg); z-index: 2; }
+  .stacked-cards img:nth-child(3) { top: 6px; left: 28px; transform: rotate(2deg); z-index: 3; }
+  .stacked-cards img:nth-child(4) { top: 4px; left: 42px; transform: rotate(5deg); z-index: 4; }
 
   /* ══════════════════════════════
      MID CTA
@@ -2664,7 +2680,12 @@
 
   <div class="benefit-grid">
     <div class="benefit-card featured">
-      <span class="emoji">🎁</span>
+      <div class="stacked-cards">
+        <img src="images/신세계10만원.jpg" alt="신세계 상품권 10만원">
+        <img src="images/신세계10만원.jpg" alt="신세계 상품권 10만원">
+        <img src="images/신세계10만원.jpg" alt="신세계 상품권 10만원">
+        <img src="images/신세계10만원.jpg" alt="신세계 상품권 10만원">
+      </div>
       <h4>최대 40만원</h4>
       <p>얼음정수기 기준 현금성 혜택<br>설치 완료일 지급</p>
     </div>
