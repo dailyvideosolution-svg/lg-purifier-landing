@@ -1325,14 +1325,20 @@
     position: relative;
     overflow: hidden;
   }
+  .tcc-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
   .tcc-side.others .tcc-img {
-    background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+    background: #1a1a1a;
+  }
+  .tcc-side.others .tcc-img img {
     filter: grayscale(100%);
-    color: rgba(255,255,255,0.4);
   }
   .tcc-side.lg .tcc-img {
     background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 50%, #f0fdf4 100%);
-    color: #059669;
   }
   .tcc-img-label {
     position: absolute;
@@ -2825,7 +2831,7 @@
         <div class="tcc-side others">
           <div class="tcc-img">
             <span class="tcc-img-label">타사</span>
-            💧
+            <img src="images/타사얼음.png" alt="타사 얼음 상온 보관">
           </div>
           <div class="tcc-side-title">타사 정수기</div>
           <div class="tcc-side-desc">얼음을 상온 보관<br>시간 경과 시 녹음 발생</div>
@@ -2834,7 +2840,7 @@
         <div class="tcc-side lg">
           <div class="tcc-img">
             <span class="tcc-img-label">LG전자</span>
-            🧊
+            <img src="images/LG얼음.png" alt="LG 얼음 냉동 보관">
           </div>
           <div class="tcc-side-title">LG전자 퓨리케어</div>
           <div class="tcc-side-desc">얼음을 냉동 보관<br>제빙 직후부터 신선</div>
@@ -2852,7 +2858,7 @@
         <div class="tcc-side others">
           <div class="tcc-img">
             <span class="tcc-img-label">타사</span>
-            🧪
+            <img src="images/타사스테인리스.jpg" alt="타사 플라스틱 유로">
           </div>
           <div class="tcc-side-title">타사 정수기</div>
           <div class="tcc-side-desc">플라스틱 유로 사용<br>세균 번식 우려</div>
@@ -2861,7 +2867,7 @@
         <div class="tcc-side lg">
           <div class="tcc-img">
             <span class="tcc-img-label">LG전자</span>
-            ⚙️
+            <img src="images/LG스테인리스.jpg" alt="LG 올스테인리스 유로">
           </div>
           <div class="tcc-side-title">LG전자 퓨리케어</div>
           <div class="tcc-side-desc">물 닿는 유로 전체<br>올스테인리스 설계</div>
@@ -2879,7 +2885,7 @@
         <div class="tcc-side others">
           <div class="tcc-img">
             <span class="tcc-img-label">타사</span>
-            ⚠️
+            <img src="images/타사플라스틱.jpg" alt="타사 플라스틱 미세플라스틱">
           </div>
           <div class="tcc-side-title">타사 정수기</div>
           <div class="tcc-side-desc">플라스틱 유로에서<br>미세플라스틱 발생 가능</div>
@@ -2888,7 +2894,7 @@
         <div class="tcc-side lg">
           <div class="tcc-img">
             <span class="tcc-img-label">LG전자</span>
-            💧
+            <img src="images/LG플라스틱.png" alt="LG 스테인리스 미세플라스틱 차단">
           </div>
           <div class="tcc-side-title">LG전자 퓨리케어</div>
           <div class="tcc-side-desc">스테인리스 유로로<br>발생 요인 원천 차단</div>
